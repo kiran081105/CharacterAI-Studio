@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+:root{font-family:'DM Sans',sans-serif;color:#ececf6;background:#0c0b14;font-synthesis:none}
+*{box-sizing:border-box}body{margin:0;min-width:320px}button,input,textarea{font:inherit}
+button{cursor:pointer}.shell{min-height:100vh;display:grid;grid-template-columns:245px 1fr}
+.sidebar{background:#11101b;border-right:1px solid #292638;padding:28px 18px;display:flex;flex-direction:column}
+.brand{font:700 20px 'Space Grotesk';letter-spacing:-.8px;margin-bottom:54px}.brand em{color:#a78bfa;font-style:normal}.brand-mark{color:#a78bfa;margin-right:8px}
+.nav-label,.eyebrow,.topbar{font-size:10px;letter-spacing:1.5px;color:#89869d;font-weight:700}.nav-label{padding-left:12px}
+.nav{border:0;background:transparent;color:#aaa7bb;text-align:left;padding:13px 12px;border-radius:9px;margin:3px 0}.nav.active,.nav:hover{background:#242036;color:#d8ccff}
+.sidebar-note{margin-top:auto;background:#1a1728;border:1px solid #302943;padding:16px;border-radius:12px;font-size:13px}.sidebar-note p{color:#9691a8;line-height:1.5}
+.main{padding:0 42px;max-width:1200px;width:100%;margin:auto;min-height:100vh;display:flex;flex-direction:column}
+.topbar{height:76px;border-bottom:1px solid #252333;display:flex;align-items:center;justify-content:space-between;margin-bottom:48px}
+.status{color:#9d92c4;letter-spacing:0}.main h2{font:600 28px 'Space Grotesk';margin:5px 0 24px}
+.section-title{display:flex;justify-content:space-between;align-items:center}.section-title>span{color:#a39eb2;font-size:13px}
+.character-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.character-card{background:#171522;border:1px solid #302c40;border-radius:14px;padding:18px;text-align:left;color:#f0edf9;display:flex;gap:13px;align-items:flex-start;min-height:140px}
+.character-card:hover{border-color:#8b70d8;transform:translateY(-2px)}.character-card h3{margin:3px 0 7px}.character-card p{color:#a5a0b5;font-size:13px;line-height:1.5;margin:0}.avatar{width:42px;height:42px;flex:none;border-radius:13px;background:linear-gradient(135deg,#7657c7,#342b5b);display:grid;place-items:center;font:700 20px 'Space Grotesk'}
+.open{font-size:11px;color:#b6a1ff;white-space:nowrap;margin-left:auto;align-self:flex-end}
+.studio-form,.chat{background:#171522;border:1px solid #302c40;border-radius:16px;padding:24px;max-width:760px}
+.studio-form label{display:block;color:#c6c1d3;font-size:13px;margin:16px 0}.studio-form input,.studio-form textarea,.composer input{display:block;width:100%;margin-top:8px;background:#100f19;border:1px solid #383348;color:#f4f0ff;border-radius:9px;padding:12px;outline:none}
+.studio-form textarea{min-height:90px;resize:vertical}.studio-form input:focus,.studio-form textarea:focus,.composer input:focus{border-color:#9878ed}
+.studio-form button,.composer button{background:#8b6be0;color:white;border:0;border-radius:9px;padding:12px 18px;font-weight:600}.studio-form button:disabled,.composer button:disabled{opacity:.5}
+.chat{max-width:850px;width:100%;height:min(680px,75vh);display:flex;flex-direction:column}.chat header{display:flex;align-items:center;gap:12px;border-bottom:1px solid #302c40;padding-bottom:16px}.chat header small{display:block;color:#9c97ad;margin-top:4px}.avatar.small{width:36px;height:36px}
+.messages{flex:1;overflow:auto;padding:20px 4px}.bubble{max-width:80%;padding:11px 14px;border-radius:12px;margin:12px 0;background:#252235}.bubble.user{margin-left:auto;background:#3b2e60}.bubble small{color:#c1b1f3;font-size:10px}.bubble p{margin:5px 0 0;white-space:pre-wrap;line-height:1.5}.composer{display:flex;gap:10px}.composer input{margin:0}.empty,.muted{color:#918ca2;text-align:center;padding:30px}.error{color:#ff9999}.back{background:none;border:0;color:#b7a3f5;margin:0 0 16px;text-align:left}
+footer{margin-top:auto;padding:28px 0;color:#6f6b7e;font-size:11px}
+@media(max-width:700px){.shell{grid-template-columns:1fr}.sidebar{padding:16px}.brand{margin-bottom:18px}.sidebar-note{display:none}.main{padding:0 18px}.topbar{margin-bottom:28px}}
